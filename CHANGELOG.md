@@ -1,6 +1,14 @@
 cookbook-drill CHANGELOG
 ===============
 
+## 1.0.0
+
+  - Miguel Negrón
+    - [455ae08] Merge pull request #6 from redBorder/improvement/#27293_minio_to_seaweed
+  - manegron
+    - [455ae08] Merge pull request #6 from redBorder/improvement/#27293_minio_to_seaweed
+    - [1f1445f] Swap minio by seaweed
+
 ## 0.0.4
 
   - manegron

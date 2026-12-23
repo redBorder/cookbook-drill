@@ -1,6 +1,14 @@
 cookbook-drill CHANGELOG
 ===============
 
+## 2.0.0
+
+  - Miguel Negrón
+    - [d397840] Merge pull request #8 from redBorder/improvement/#27292_remove_consul
+  - manegron
+    - [d397840] Merge pull request #8 from redBorder/improvement/#27292_remove_consul
+    - [fc30e72] Remove consul dependencies
+
 ## 1.0.0
 
   - Miguel Negrón

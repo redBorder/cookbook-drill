@@ -1,6 +1,6 @@
 Name: cookbook-drill
 Version: %{__version}
-Release: %{__release}
+Release: %{__release}%{?dist}
 BuildArch: noarch
 Summary: cookbook to install and configure drill in the redborder platform
 

@@ -1,6 +1,13 @@
 cookbook-drill CHANGELOG
 ===============
 
+## 2.0.2
+
+  - Miguel Negrón
+    - [03091ba] Merge pull request #10 from redBorder/bugfix/rpm_release
+  - manegron
+    - [03091ba] Use the same RPM release as the other cookbooks
+
 ## 2.0.1
 
   - Miguel Negrón

@@ -1,6 +1,13 @@
 cookbook-drill CHANGELOG
 ===============
 
+## 2.0.1
+
+  - Miguel Negrón
+    - [85ae707] Merge pull request #9 from redBorder/feature/sbom
+  - manegron
+    - [85ae707] Generate the SBOM and the vulnerability report of each release
+
 ## 2.0.0
 
   - Miguel Negrón

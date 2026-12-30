@@ -1,6 +1,13 @@
 cookbook-drill CHANGELOG
 ===============
 
+## 2.0.3
+
+  - Miguel Negrón
+    - [cc8de3f] Merge pull request #11 from redBorder/improvement/#27985_pin_ci_tools
+  - manegron
+    - [e50bd74] Pin the CI tools and restrict the workflow token
+
 ## 2.0.2
 
   - Miguel Negrón

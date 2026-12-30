@@ -1,6 +1,13 @@
 cookbook-drill CHANGELOG
 ===============
 
+## 2.0.5
+
+  - Miguel Negrón
+    - [46b24f6] Merge pull request #16 from redBorder/improvement/#28026_cookbook_sbom_deps
+  - manegron
+    - [58eb323] Add the cookbook dependencies and the installed packages to the SBOM
+
 ## 2.0.4
 
   - Miguel Negrón

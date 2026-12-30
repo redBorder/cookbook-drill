@@ -1,6 +1,13 @@
 cookbook-drill CHANGELOG
 ===============
 
+## 2.0.4
+
+  - Miguel Negrón
+    - [8316d20] Merge pull request #15 from redBorder/improvement/#28023_actions_node24
+  - manegron
+    - [826d801] Update the pinned actions to their Node 24 versions
+
 ## 2.0.3
 
   - Miguel Negrón
